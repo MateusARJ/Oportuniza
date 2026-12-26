@@ -10,6 +10,7 @@ Se algo quebrar uma regra, pare e avise.
 
 - `apps/api`: backend (Node.js, TypeScript, Express). Leia `apps/api/AGENTS.md`.
 - `apps/web`: frontend, stack a definir. Leia `apps/web/AGENTS.md`.
+- `docs`: produto, arquitetura, specs, comunidade e apresentação. Comece por `docs/README.md`.
 - `CONTRIBUTING.md`: branches, commits e pull requests.
 
 ## Ainda não decidido
@@ -26,6 +27,11 @@ Quando a equipe decidir, atualize esta lista.
 
 ## Como trabalhar
 
+- Considere `docs/01-product/evaluation-criteria.md` ao planejar ou priorizar. Se a tarefa não
+  sustenta nenhum critério, diga isso antes de começar.
+- Antes de implementar uma funcionalidade, leia a spec em `docs/03-specs`. Se não existir, avise.
+- Nunca invente dado da comunidade, entrevista, parceria, número ou resultado. O que está como
+  **A preencher** só é preenchido com informação dada pela equipe.
 - Altere só o app da tarefa e avise se precisar mexer na raiz.
 - Mudança em rota ou formato de JSON afeta o frontend: destaque-a na resposta.
 - Não leia o `.env`. Use `.env.example`.

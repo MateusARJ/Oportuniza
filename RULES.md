@@ -9,6 +9,9 @@ a passo de branches e pull requests está no [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## 1. Princípios
 
+O projeto existe para atender aos [critérios](docs/01-product/evaluation-criteria.md): eles definem o
+que tem prioridade.
+
 - **PROJ-01: Pensar em quem usa.** O público inclui pessoas com pouca familiaridade com
   tecnologia, muitas vezes no celular. Textos são curtos, em português simples e sem termo técnico.
 - **PROJ-02: Simplicidade.** Resolva o problema atual. Não crie abstração, pasta, opção ou
