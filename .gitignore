@@ -16,3 +16,6 @@ apps/api/src/infrastructure/database/generated/
 # Configuração pessoal de agentes
 .claude/
 CLAUDE.local.md
+
+# Documentos internos do grupo (contêm nomes de pessoas)
+/documents/

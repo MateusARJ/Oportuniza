@@ -5,7 +5,7 @@
 
 ## Contexto
 
-O mural precisa guardar oportunidades com pouca manutenção e, segundo a issue #1, custo zero durante
+O mural precisa guardar oportunidades com pouca manutenção e custo zero durante
 o projeto.
 
 ## Decisão

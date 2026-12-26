@@ -12,9 +12,9 @@ primeiro a que sustenta um critério ainda sem evidência.
 | 2   | Criatividade e inovação                 | O que há de original e como usamos o que aprendemos no curso                     | A preencher: diferencial em relação a grupos de WhatsApp e sites de vagas | Pendente |
 | 3   | Relevância e impacto social             | Benefício concreto para a comunidade e resultados realistas                      | "Resultados esperados" na [visão do produto](overview.md)                 | Pendente |
 | 4   | Metodologia, planejamento e viabilidade | Etapas adequadas ao tempo, aos recursos e ao que sabemos fazer                   | Issues e PRs do GitHub, [decisões](../02-architecture/decisions/adr/)     | Parcial  |
-| 5   | Identificação e escuta do público       | Quem é a comunidade e como ela participou da definição do problema e da solução  | [Escuta](../04-community/listening.md)                                    | Pendente |
-| 6   | Articulação com a comunidade            | Diálogo e parcerias dentro e fora do campus, e como chegamos às pessoas          | [Parcerias](../04-community/partnerships.md)                              | Pendente |
-| 7   | Domínio, comunicação e equipe           | Todos conhecem o projeto, participam e respondem às perguntas                    | [Preparação](../05-presentation/README.md)                                | Pendente |
+| 5   | Identificação e escuta do público       | Quem é a comunidade e como ela participou da definição do problema e da solução  | A preencher                                                               | Pendente |
+| 6   | Articulação com a comunidade            | Diálogo e parcerias dentro e fora do campus, e como chegamos às pessoas          | A preencher                                                               | Pendente |
+| 7   | Domínio, comunicação e equipe           | Todos conhecem o projeto, participam e respondem às perguntas                    | A preencher                                                               | Pendente |
 | 8   | Uso e funcionalidades                   | A solução funcionando, fácil de usar, acessível e ligada às necessidades ouvidas | Demonstração do mural                                                     | Pendente |
 
 ## O que isso exige do desenvolvimento
@@ -23,7 +23,7 @@ primeiro a que sustenta um critério ainda sem evidência.
   entrar em contato, vem antes de qualquer extra.
 - **Acessível desde o início (8).** Funciona em celular de 360 px, com contraste adequado, letras
   legíveis, botões grandes e textos simples.
-- **Ligado ao que ouvimos (5 e 8).** A spec cita a necessidade que atende. Se ninguém pediu,
+- **Ligado ao que ouvimos (5 e 8).** A issue cita a necessidade que atende. Se ninguém pediu,
   questione antes de construir.
 - **Explicável por qualquer integrante (7).** Código simples e decisões registradas. Quem usou IA
   entende e sabe explicar o que entregou.

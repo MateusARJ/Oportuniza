@@ -8,7 +8,7 @@ Projeto de extensão: um mural de vagas e bicos com foco em infraestrutura civil
 apps/
   api/   Backend: Node.js, TypeScript e Express (MVC + Clean Architecture)
   web/   Frontend: stack a definir
-docs/    Produto, arquitetura, specs, comunidade e apresentação
+docs/    Produto e arquitetura
 ```
 
 ## Como rodar
@@ -39,6 +39,6 @@ Para mudar a configuração, copie `apps/api/.env.example` para `apps/api/.env`.
 
 - [Documentação do projeto](docs/README.md) e [critérios de avaliação](docs/01-product/evaluation-criteria.md)
 - [Regras do projeto](RULES.md), [da API](apps/api/RULES.md) e [do frontend](apps/web/RULES.md)
-- [Arquitetura da API](apps/api/README.md)
+- [Arquitetura da API](apps/api/ARCHITECTURE.md) e [suas regras de negócio e casos de uso](apps/api/docs/)
 - [Como contribuir](CONTRIBUTING.md)
 - [Guia para agentes de IA](AGENTS.md)

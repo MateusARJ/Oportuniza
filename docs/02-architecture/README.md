@@ -5,7 +5,7 @@ Navegador → apps/web (stack a definir) → HTTP/JSON → apps/api (Express) �
 ```
 
 - O frontend só conversa com a API; só a API acessa o banco.
-- As camadas da API estão no [README](../../apps/api/README.md) e nas [regras](../../apps/api/RULES.md).
+- As camadas da API estão no [ARCHITECTURE.md](../../apps/api/ARCHITECTURE.md) e nas [regras](../../apps/api/RULES.md).
 - O formato do contrato entre os dois está no [RULES.md](../../RULES.md), seção 2.
 
 ## Decisões (ADR)

@@ -6,7 +6,7 @@
 ## Contexto
 
 A equipe se divide entre backend e frontend e precisa começar em paralelo, sem conflito. A stack do
-frontend ainda não foi escolhida (issue #1).
+frontend ainda não foi escolhida.
 
 ## Decisão
 

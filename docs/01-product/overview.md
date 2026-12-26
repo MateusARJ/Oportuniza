@@ -1,7 +1,6 @@
 # Visão do produto
 
-Resumo do que já está planejado nas [issues](https://github.com/MateusARJ/Oportuniza/issues). O
-documento de origem é o pré-projeto _Mural Digital de Vagas e Bicos_.
+Resumo do que está planejado. O documento de origem é o pré-projeto _Mural Digital de Vagas e Bicos_.
 
 ## O que é
 
@@ -11,8 +10,7 @@ manutenção.
 
 ## Problema
 
-**A preencher:** o problema em até três frases, com o que a comunidade relatou em
-[04-community](../04-community/) e, se houver, dados com fonte.
+**A preencher:** o problema em até três frases, com o que a comunidade relatou e, se houver, dados com fonte.
 
 ## Para quem
 
@@ -29,13 +27,11 @@ deve responder a uma parte do problema e ter um resultado que dê para verificar
 
 ## Escopo do MVP
 
-| Funcionalidade                                     | Issue |
-| -------------------------------------------------- | ----- |
-| Publicar uma oportunidade                          | #11   |
-| Ver, filtrar e buscar oportunidades                | #12   |
-| Entrar em contato, com link para o WhatsApp        | #12   |
-| Encerrar uma oportunidade                          | #13   |
-| Página Sobre, termos de uso e aviso de privacidade | #14   |
+- Publicar uma oportunidade
+- Ver, filtrar e buscar oportunidades
+- Entrar em contato, com link para o WhatsApp
+- Encerrar uma oportunidade
+- Página Sobre, termos de uso e aviso de privacidade
 
 ## O que o mural não faz
 
