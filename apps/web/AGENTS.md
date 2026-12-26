@@ -5,4 +5,4 @@ informar a escolha da equipe.
 
 As regras de `RULES.md` nesta pasta já valem para qualquer stack.
 
-Depois da escolha, siga o `README.md` desta pasta e substitua este arquivo pelas convenções reais.
+Depois da escolha, siga o `README.md` desta pasta, preencha o `ARCHITECTURE.md` e substitua este arquivo pelas convenções reais.

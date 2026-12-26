@@ -1,6 +1,11 @@
 # API: guia para agentes
 
-Leia `RULES.md` (o que não pode ser quebrado) e `README.md` (fluxo e convenções) nesta pasta.
+Leia nesta pasta `RULES.md` (o que não pode ser quebrado), `ARCHITECTURE.md` (camadas e fluxo) e
+`README.md` (convenções).
+
+Antes de implementar uma funcionalidade, leia o caso de uso e as regras em `docs` e a spec em `specs`.
+Se faltar algum, estiver como proposta ou tiver item **Em aberto** que afete a tarefa, avise e
+pergunte. Não complete com suposição.
 
 ## Onde colocar cada coisa
 

@@ -4,27 +4,11 @@ Antes de contribuir, leia as [regras da API](RULES.md).
 
 Backend em Node.js, TypeScript e Express, organizado em MVC + Clean Architecture.
 
-## Camadas
+## Documentação
 
-| Pasta                | Responsabilidade                                                   | Pode importar de        |
-| -------------------- | ------------------------------------------------------------------ | ----------------------- |
-| `src/domain`         | Entidades, objetos de valor, regras e erros                        | nada                    |
-| `src/application`    | Casos de uso, DTOs e interfaces (repositórios e serviços externos) | `domain`                |
-| `src/infrastructure` | Configuração, banco, repositórios e serviços concretos             | `domain`, `application` |
-| `src/presentation`   | Controllers, rotas, middlewares, validadores e presenters          | `domain`, `application` |
-| `src/main`           | Liga as dependências e inicia o servidor                           | todas                   |
-
-O ESLint reprova importações que quebrem essas regras.
-
-No MVC, o **Model** é `domain` + `application`, a **View** é `presentation/presenters`
-(formato do JSON de resposta) e o **Controller** é `presentation/controllers`.
-
-## Fluxo de uma requisição
-
-`rota → controller → caso de uso → repositório → caso de uso → presenter → resposta`
-
-Use o `health` como exemplo: `check-health.ts`, `health-controller.ts`,
-`health-presenter.ts`, `health-routes.ts` e o registro em `src/main/routes.ts`.
+- [Arquitetura](ARCHITECTURE.md): camadas e fluxo de uma requisição.
+- [Docs](docs/): requisitos, regras de negócio e casos de uso.
+- [Specs](specs/): contrato de cada rota antes do código.
 
 ## Convenções
 
