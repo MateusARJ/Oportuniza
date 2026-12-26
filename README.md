@@ -24,16 +24,19 @@ Para mudar a configuração, copie `apps/api/.env.example` para `apps/api/.env`.
 
 ## Comandos
 
-| Comando             | O que faz                       |
-| ------------------- | ------------------------------- |
-| `npm run dev:api`   | Inicia a API com recarregamento |
-| `npm test`          | Roda os testes                  |
-| `npm run lint`      | Verifica o código e as camadas  |
-| `npm run typecheck` | Verifica os tipos               |
-| `npm run format`    | Formata os arquivos             |
-| `npm run build`     | Gera a versão de produção       |
+| Comando             | O que faz                        |
+| ------------------- | -------------------------------- |
+| `npm run dev:api`   | Inicia a API com recarregamento  |
+| `npm run check`     | Roda todas as verificações do CI |
+| `npm test`          | Roda os testes                   |
+| `npm run lint`      | Verifica o código e as camadas   |
+| `npm run typecheck` | Verifica os tipos                |
+| `npm run format`    | Formata os arquivos              |
+| `npm run build`     | Gera a versão de produção        |
 
 ## Documentação
 
+- [Regras do projeto](RULES.md), [da API](apps/api/RULES.md) e [do frontend](apps/web/RULES.md)
 - [Arquitetura da API](apps/api/README.md)
 - [Como contribuir](CONTRIBUTING.md)
+- [Guia para agentes de IA](AGENTS.md)
