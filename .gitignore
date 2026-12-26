@@ -1,6 +1,7 @@
 node_modules/
 dist/
 coverage/
+apps/api/src/infrastructure/database/generated/
 *.log
 *.tsbuildinfo
 
@@ -11,3 +12,7 @@ coverage/
 .DS_Store
 .idea/
 .vscode/
+
+# Configuração pessoal de agentes
+.claude/
+CLAUDE.local.md

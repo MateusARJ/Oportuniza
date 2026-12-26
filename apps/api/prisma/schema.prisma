@@ -1,0 +1,14 @@
+// Modelos do banco. Depois de alterar, rode `npm run db:migrate` na raiz.
+
+generator client {
+  provider               = "prisma-client"
+  output                 = "../src/infrastructure/database/generated"
+  runtime                = "nodejs"
+  moduleFormat           = "esm"
+  generatedFileExtension = "ts"
+  importFileExtension    = "js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
