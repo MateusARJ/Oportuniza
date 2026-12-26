@@ -1,0 +1,37 @@
+name: TEST
+description: Criar ou melhorar testes
+title: '[TEST] '
+labels: [TEST]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que precisa ser testado
+      description: Funcionalidade ou arquivo.
+    validations:
+      required: true
+  - type: textarea
+    id: cenarios
+    attributes:
+      label: Cenários
+      description: Caminho principal, erros e limites.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Está pronto quando
+      description: Critérios que outra pessoa consiga conferir.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: relacionadas
+    attributes:
+      label: Issues relacionadas
+      description: 'Dependências ou issue do outro app. Exemplo: depende de #3.'
+    validations:
+      required: false

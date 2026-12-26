@@ -1,0 +1,42 @@
+name: DESIGN
+description: Interface, identidade visual e experiência de uso
+title: '[DESIGN] '
+labels: [DESIGN]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que precisa ser desenhado
+      description: Telas ou componentes afetados.
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Por quê
+      description: Que problema da pessoa usuária isso resolve.
+    validations:
+      required: true
+  - type: textarea
+    id: referencias
+    attributes:
+      label: Referências
+      description: Links, prints ou rascunhos.
+    validations:
+      required: false
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Está pronto quando
+      description: Critérios que outra pessoa consiga conferir.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: relacionadas
+    attributes:
+      label: Issues relacionadas
+      description: 'Dependências ou issue do outro app. Exemplo: depende de #3.'
+    validations:
+      required: false

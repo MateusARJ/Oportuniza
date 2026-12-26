@@ -1,0 +1,44 @@
+name: FIX
+description: Algo não funciona como deveria
+title: '[FIX] '
+labels: [FIX]
+body:
+  - type: textarea
+    id: atual
+    attributes:
+      label: O que acontece
+      description: Não cole senhas, tokens nem dados pessoais.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que deveria acontecer
+      description: Comportamento correto.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduzir
+    attributes:
+      label: Como reproduzir
+      description: Passo a passo, com prints se ajudar.
+      value: |
+        1. 
+    validations:
+      required: true
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Está pronto quando
+      description: Critérios que outra pessoa consiga conferir.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: relacionadas
+    attributes:
+      label: Issues relacionadas
+      description: 'Dependências ou issue do outro app. Exemplo: depende de #3.'
+    validations:
+      required: false

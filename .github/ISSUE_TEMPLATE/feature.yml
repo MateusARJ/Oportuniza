@@ -1,0 +1,42 @@
+name: FEATURE
+description: Nova funcionalidade
+title: '[FEATURE] '
+labels: [FEATURE]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que precisa ser feito
+      description: Descreva o comportamento esperado.
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Por quê
+      description: Quem precisa disso e qual problema resolve.
+    validations:
+      required: true
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Está pronto quando
+      description: Critérios que outra pessoa consiga conferir.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: contrato
+    attributes:
+      label: Contrato entre API e web
+      description: Método, URL, entrada, saída e erros, se envolver os dois lados.
+    validations:
+      required: false
+  - type: textarea
+    id: relacionadas
+    attributes:
+      label: Issues relacionadas
+      description: 'Dependências ou issue do outro app. Exemplo: depende de #3.'
+    validations:
+      required: false

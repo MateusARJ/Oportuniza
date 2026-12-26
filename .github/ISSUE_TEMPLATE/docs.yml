@@ -1,0 +1,35 @@
+name: DOCS
+description: Criar ou corrigir documentação
+title: '[DOCS] '
+labels: [DOCS]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que precisa ser documentado
+      description: Assunto e arquivo, se já souber.
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Por quê
+      description: Que dúvida isso resolve e para quem.
+    validations:
+      required: true
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Está pronto quando
+      description: Critérios que outra pessoa consiga conferir.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: relacionadas
+    attributes:
+      label: Issues relacionadas
+      description: 'Dependências ou issue do outro app. Exemplo: depende de #3.'
+    validations:
+      required: false
