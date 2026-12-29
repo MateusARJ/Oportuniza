@@ -2,7 +2,7 @@
 
 Espaço reservado para o frontend. A stack ainda não foi definida.
 
-Ao escolher, crie o projeto nesta pasta com o nome `@oportuniza/web` no `package.json`.
+Ao escolher, crie o projeto nesta pasta com o nome `@empreitou/web` no `package.json`.
 O workspace da raiz já reconhece `apps/*`. Se houver scripts `lint`, `typecheck`, `test` e
 `build`, eles passam a rodar junto com os da API.
 

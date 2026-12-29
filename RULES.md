@@ -1,6 +1,6 @@
 # Regras do projeto
 
-O Oportuniza é um mural de vagas e bicos com foco em infraestrutura civil. Este arquivo é o
+O Empreitou é um mural de vagas e bicos com foco em infraestrutura civil. Este arquivo é o
 acordo entre todos que trabalham nele, pessoas e agentes de IA: como API e web convivem, quais
 convenções usamos e o que não pode ser quebrado.
 
