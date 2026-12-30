@@ -4,9 +4,12 @@ Resumo do que está planejado. O documento de origem é o pré-projeto _Mural Di
 
 ## O que é
 
-Um site simples para divulgar vagas, diárias, bicos e serviços no bairro Caixa D'Água, em
-Piripiri (PI), com foco em infraestrutura civil: construção, elétrica, hidráulica, pintura e
-manutenção.
+Um site simples para divulgar serviços no bairro Caixa D'Água, em Piripiri (PI), com foco em
+infraestrutura civil. O piloto aceita só serviços de construção e manutenção, como elétrica,
+hidráulica e pintura.
+
+Cada anúncio é de um tipo: **"ofereço serviço"** ou **"preciso de serviço"**. Todo anúncio passa pela
+aprovação da equipe antes de aparecer no mural.
 
 ## Problema
 
@@ -14,8 +17,10 @@ manutenção.
 
 ## Para quem
 
-- **Quem procura:** pessoas do bairro em busca de emprego, diária ou bico.
-- **Quem publica:** quem precisa contratar um serviço ou quer oferecer o seu.
+- **Morador que procura um profissional:** vê o mural e chama pelo WhatsApp, sem precisar de login.
+  Se preferir, entra com login e publica um anúncio "preciso de serviço".
+- **Profissional que oferece o seu serviço:** entra com login e publica um anúncio "ofereço serviço".
+  Também pode ver no mural quem está precisando de um.
 
 Partimos da hipótese de que parte do público tem pouca familiaridade digital e usa mais o celular.
 **A preencher:** confirmar ou corrigir isso com a escuta.
@@ -27,10 +32,14 @@ deve responder a uma parte do problema e ter um resultado que dê para verificar
 
 ## Escopo do MVP
 
-- Publicar uma oportunidade
-- Ver, filtrar e buscar oportunidades
+- Criar a conta e entrar com Google, ver os próprios dados e sair
+- Enviar um anúncio, que fica em análise até a decisão da equipe
+- Aceitar ou recusar o anúncio, só pela equipe: apenas o aceito aparece no mural
+- Ver, filtrar e buscar os anúncios do mural, sem login
 - Entrar em contato, com link para o WhatsApp
-- Encerrar uma oportunidade
+- Ver os próprios anúncios e a situação de cada um
+- Apagar o próprio anúncio
+- Denunciar um anúncio para a equipe
 - Página Sobre, termos de uso e aviso de privacidade
 
 ## O que o mural não faz
