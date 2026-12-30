@@ -1,4 +1,4 @@
-# Oportuniza
+# Empreitou
 
 Projeto de extensão: um mural de vagas e bicos com foco em infraestrutura civil.
 
