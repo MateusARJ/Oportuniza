@@ -54,8 +54,8 @@ que tem prioridade.
 - **PROJ-11: Idioma.** Código, nomes de arquivo e campos em inglês. Interface, mensagens ao
   usuário, documentação, commits e pull requests em português.
 - **PROJ-12: Um nome para cada coisa.** A equipe usa os mesmos termos na conversa, no código, na
-  API e no banco. O anúncio é `opportunity` (oportunidade) em todo lugar;
-  vaga, diária, bico e serviço são tipos dela.
+  API e no banco. O anúncio é `opportunity` (oportunidade) em todo lugar, e só há dois tipos:
+  "ofereço serviço" (`offer`) e "preciso de serviço" (`request`).
 - **PROJ-13: TypeScript estrito na API.** Não use `any` nem `@ts-ignore` para calar um erro de
   tipo. Se a web também usar TypeScript, vale o mesmo.
 - **PROJ-14: Comentário explica o motivo.** O que o código faz deve ficar claro nos nomes.
