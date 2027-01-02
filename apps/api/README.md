@@ -15,6 +15,8 @@ Backend em Node.js, TypeScript e Express, organizado em MVC + Clean Architecture
 - Arquivos em `kebab-case`, classes em `PascalCase`.
 - Importações relativas terminam em `.js`, mesmo em arquivos `.ts` (exigência do ESM no Node).
 - Erros esperados estendem `AppError`; o status HTTP é mapeado em `error-handler.ts`.
+- Entrada: valide com `parseInput` e um schema Zod, com a mensagem de cada campo em português.
+- Rota com limite de tentativas: use `limitRequests`, uma chamada para cada rota.
 - Variável de ambiente nova: inclua em `infrastructure/config/env.ts` e em `.env.example`.
 - Testes de regra em `tests/unit`, testes de rota em `tests/integration`.
 - Apague o `.gitkeep` ao criar o primeiro arquivo da pasta.
@@ -24,6 +26,13 @@ Backend em Node.js, TypeScript e Express, organizado em MVC + Clean Architecture
 ```json
 { "error": { "code": "NOT_FOUND", "message": "Recurso não encontrado" } }
 ```
+
+Os códigos e o erro de validação estão na [spec de erros](specs/errors.md).
+
+## Testar uma rota pelo Postman ou `curl`
+
+Rotas que alteram dados só aceitam os endereços de `WEB_ORIGINS`. Fora do navegador, acrescente o
+cabeçalho `Origin: http://localhost:5173`. Sem ele, a resposta é 403.
 
 ## Banco de dados
 

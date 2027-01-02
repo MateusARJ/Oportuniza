@@ -5,8 +5,8 @@ O painel privado em que a equipe faz a triagem: decide se um pedido passa para o
 - **Situação:** Proposta. Falta o acordo entre backend e frontend (PROJ-07).
 - **Base:** [regras](../docs/02-business-rules/opportunity.md) RN-16 a RN-19 e
   [casos de uso](../docs/03-use-cases/opportunity.md) UC-03, UC-04 e UC-09.
-- **Depende de:** login e papel de equipe, na spec de [conta](account.md). Valores fixos, formato dos erros e dados
-  guardados estão na [spec de anúncios](opportunities.md).
+- **Depende de:** login e papel de equipe, na spec de [conta](account.md). Valores fixos, códigos de erro e
+  dados guardados estão na [spec de anúncios](opportunities.md), e o formato dos erros, na [spec de erros](errors.md).
 
 ## Rotas
 
