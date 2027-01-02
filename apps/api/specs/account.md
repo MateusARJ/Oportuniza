@@ -4,7 +4,7 @@
 - **Já decidido:** o login usa o Supabase Auth, em duas fases. O ADR ainda será escrito.
 - **Base:** [requisitos](../docs/01-requirements/account.md), [regras](../docs/02-business-rules/account.md),
   [dados pessoais](../docs/02-business-rules/privacy.md) e [casos de uso](../docs/03-use-cases/account.md).
-- O formato dos erros está na [spec de anúncios](opportunities.md).
+- O formato dos erros está na [spec de erros](errors.md).
 
 ## Quem faz o quê
 

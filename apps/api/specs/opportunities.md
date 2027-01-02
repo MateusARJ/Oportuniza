@@ -152,18 +152,7 @@ Valem também para o Mural de Pedidos.
 | 409    | `INVALID_STATUS_CHANGE` | Aceitar o que não está em análise, ou recusar o que já foi recusado  |
 | 429    | `TOO_MANY_REQUESTS`     | Muitas denúncias em pouco tempo (proposta, RN-44)                    |
 
-O erro de validação acrescenta `fields` ao formato atual, para a tela mostrar a mensagem ao lado do
-campo:
-
-```json
-{
-  "error": {
-    "code": "VALIDATION_ERROR",
-    "message": "Confira os campos destacados.",
-    "fields": [{ "field": "title", "message": "Escreva um título com pelo menos 5 letras." }]
-  }
-}
-```
+O formato, com `fields` no erro de validação, está na [spec de erros](errors.md).
 
 ## Dados guardados
 

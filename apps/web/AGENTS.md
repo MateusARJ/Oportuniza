@@ -1,8 +1,9 @@
 # Web: guia para agentes
 
-A stack ainda não foi decidida. Não crie projeto nem instale framework aqui sem a pessoa
-informar a escolha da equipe.
+Stack: React, TypeScript e Vite. Leia nesta pasta `RULES.md` (o que não pode ser quebrado) e
+`ARCHITECTURE.md` (pastas e fluxo de dados).
 
-As regras de `RULES.md` nesta pasta já valem para qualquer stack.
+O projeto ainda não foi criado: isso é a issue #61.
 
-Depois da escolha, siga o `README.md` desta pasta, preencha o `ARCHITECTURE.md` e substitua este arquivo pelas convenções reais.
+- Antes de criar uma tela, leia a spec da rota em `apps/api/specs`. Se faltar algo, pergunte.
+- Não instale biblioteca nem escolha item da lista "Ainda não decidido" sem perguntar.

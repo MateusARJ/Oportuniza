@@ -16,8 +16,7 @@ Se algo quebrar uma regra, pare e avise.
 ## Ainda não decidido
 
 - Stack do frontend.
-- Autenticação: provedor e fluxo. A sessão em cookie `HttpOnly` já é regra (API-09).
-- Moderação, expiração e encerramento de oportunidades.
+- Expiração de oportunidades: se o anúncio sai do mural sozinho depois de um tempo.
 
 O planejamento fica nas issues abertas do GitHub. Consulte a issue relacionada antes
 de implementar (`gh issue view <numero>`). Se ela divergir do `RULES.md`, avise.
