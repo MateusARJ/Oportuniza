@@ -1,5 +1,5 @@
 {
-  "name": "oportuniza",
+  "name": "empreitou",
   "private": true,
   "workspaces": [
     "apps/*"
@@ -8,7 +8,7 @@
     "node": ">=22.13.0"
   },
   "scripts": {
-    "dev:api": "npm run dev -w @oportuniza/api",
+    "dev:api": "npm run dev -w @empreitou/api",
     "build": "npm run build --workspaces --if-present",
     "typecheck": "npm run typecheck --workspaces --if-present",
     "test": "npm run test --workspaces --if-present",
@@ -16,9 +16,9 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run build",
-    "db:generate": "npm run db:generate -w @oportuniza/api",
-    "db:migrate": "npm run db:migrate -w @oportuniza/api --",
-    "db:studio": "npm run db:studio -w @oportuniza/api"
+    "db:generate": "npm run db:generate -w @empreitou/api",
+    "db:migrate": "npm run db:migrate -w @empreitou/api --",
+    "db:studio": "npm run db:studio -w @empreitou/api"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

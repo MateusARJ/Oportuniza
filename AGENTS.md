@@ -1,4 +1,4 @@
-# Oportuniza: guia para agentes
+# Empreitou: guia para agentes
 
 Mural de vagas e bicos com foco em infraestrutura civil. É um projeto de extensão, feito por
 uma equipe em aprendizado: prefira código simples e explique as decisões.

@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { createApp } from '../../src/main/app.js';
 
 describe('API', () => {
-  const app = createApp();
+  const app = createApp({ webOrigins: ['http://localhost:5173'] });
 
   it('GET /api/health responde ok', async () => {
     const response = await request(app).get('/api/health');
@@ -20,6 +20,7 @@ describe('API', () => {
   it('JSON malformado responde 400', async () => {
     const response = await request(app)
       .post('/api/health')
+      .set('Origin', 'http://localhost:5173')
       .set('Content-Type', 'application/json')
       .send('{invalido');
     expect(response.status).toBe(400);

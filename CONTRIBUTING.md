@@ -18,5 +18,5 @@ Usa uma IA? As skills em `.agents/skills` fazem esses passos no padrão do proje
 
 ## Dependências
 
-- Instale pela raiz, no workspace certo: `npm install <pacote> -w @oportuniza/api`.
+- Instale pela raiz, no workspace certo: `npm install <pacote> -w @empreitou/api`.
 - Se o `package-lock.json` der conflito, resolva os `package.json` e rode `npm install`.
